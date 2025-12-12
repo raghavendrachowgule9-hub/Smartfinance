@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Finance Hub</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #1b4da8;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    nav {
+      background: white;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #1b4da8;
+      font-weight: bold;
+    }
+    section {
+      padding: 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.2rem;
+      background: #1b4da8;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 1rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: #555;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Smart Finance Hub</h1>
+    <p>Your trusted guide for loans, credit cards, savings & smart investing.</p>
+  </header>
+
+  <nav>
+    <a href="#loans">Loans</a>
+    <a href="#credit-cards">Credit Cards</a>
+    <a href="#investing">Investing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="loans">
+    <h2>Best Loan Guides</h2>
+
+    <div class="card">
+      <h3>Personal Loan Comparison</h3>
+      <p>Find the lowest interest personal loans and compare repayment options.</p>
+      <a class="btn" href="#">View Loan Offers</a>
+    </div>
+
+    <div class="card">
+      <h3>Home Loan & Mortgage Tips</h3>
+      <p>Learn how to get the best mortgage rates and avoid common mistakes.</p>
+      <a class="btn" href="#">Learn More</a>
+    </div>
+  </section>
+
+  <section id="credit-cards">
+    <h2>Top Credit Card Picks</h2>
+
+    <div class="card">
+      <h3>Best Cashback Credit Cards</h3>
+      <p>Get rewards for every purchase. Compare the top cashback cards today.</p>
+      <a class="btn" href="#">View Cards</a>
+    </div>
+
+    <div class="card">
+      <h3>Beginner Friendly Credit Cards</h3>
+      <p>Build credit fast with cards designed for new users.</p>
+      <a class="btn" href="#">See Options</a>
+    </div>
+  </section>
+
+  <section id="investing">
+    <h2>Start Investing the Smart Way</h2>
+
+    <div class="card">
+      <h3>Beginner Investment Guide</h3>
+      <p>Stocks, ETFs, crypto & more explained in simple terms.</p>
+      <a class="btn" href="#">Read Guide</a>
+    </div>
+
+    <div class="card">
+      <h3>Best Investment Apps</h3>
+      <p>Discover easy-to-use apps for investing, saving & growing your money.</p>
+      <a class="btn" href="#">Compare Apps</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+    <p>For business inquiries & partnerships.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Smart Finance Hub – All Rights Reserved</p>
+  </footer>
+</body>
+</html>
